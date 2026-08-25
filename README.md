@@ -1,31 +1,55 @@
-# Movie Analysis Project
+# 🎬 IMDb Movie Analysis — Power BI
 
-A Power BI data-analysis project focused on exploring and presenting insights from IMDb movie data.
+![Power BI](https://img.shields.io/badge/Power%20BI-Data%20Analysis-F2C811?logo=powerbi&logoColor=black)
+![IMDb](https://img.shields.io/badge/Data-IMDb-informational)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
-## Project Overview
+An interactive **Power BI data-analysis project** built around IMDb movie data to explore patterns, trends, and insights through dashboards and visualizations.
 
-This project uses an IMDb movie dataset and a Power BI report to analyze movie-related information and turn the data into interactive visual insights.
+> **Note:** The repository name is `Moive-Analysis-Project`; the project itself is documented here as **Movie Analysis Project**.
 
-## Project File
+## 📌 Project Overview
 
-- `IMDB Movie data_power bi.pbix` – Power BI report containing the analysis and visualizations.
+The Power BI report transforms movie data into an interactive analytical experience. Users can explore the available movie attributes, compare trends, apply filters, and identify patterns in the dataset.
 
-## Tools
+## ✨ Key Areas
 
-- Microsoft Power BI
-- IMDb movie dataset
+- Movie-data exploration
+- Interactive Power BI visuals
+- Filtering and report navigation
+- Trend and category analysis
+- Data-driven storytelling
 
-## How to Use
+## 📁 Repository Contents
 
-1. Download or clone this repository.
-2. Open `IMDB Movie data_power bi.pbix` using Power BI Desktop.
-3. Refresh the data if the source is available locally.
-4. Explore the report pages, charts, filters, and analysis.
+| File | Description |
+|---|---|
+| `IMDB Movie data_power bi.pbix` | Power BI report containing the analysis and dashboards |
 
-## Purpose
+## 🛠️ Tech Stack
 
-The project demonstrates data analysis and visualization skills using Power BI, with a focus on extracting useful insights from movie data.
+- Microsoft Power BI Desktop
+- IMDb movie data
+- Data visualization
+- Exploratory data analysis
 
-## Author
+## 🚀 How to Use
 
-Jeevan Kanumalaputi
+1. Clone or download this repository.
+2. Install Microsoft Power BI Desktop.
+3. Open `IMDB Movie data_power bi.pbix`.
+4. If required, update the report's data-source path.
+5. Refresh the data and explore the report pages, filters, and visuals.
+
+## 🎯 Learning Outcomes
+
+- Building interactive Power BI reports
+- Exploratory data analysis
+- Data visualization and storytelling
+- Presenting analytical findings through dashboards
+
+## 👤 Author
+
+**Jeevan Kanumalaputi**
+
+- GitHub: [@Jeevan0510](https://github.com/Jeevan0510)
